@@ -1,0 +1,23 @@
+@use '../util' as u;
+
+.bg-shape-left{
+    @include u.bg-shape;
+    @include u.pink-purple-gradient;
+    left: calc(-1*var(--bg-shape-width)/2);
+    top: 0;
+
+    @include u.big{
+        left: -5%;
+    }
+}
+.bg-shape-right{
+    @include u.bg-shape;
+    background: var(--purple-extra-light);
+    right: calc(-1*var(--bg-shape-width)/2);
+    bottom: 0;
+    transform: rotate(180deg);
+    
+    @include u.big{
+        right: calc(-1*var(--bg-shape-width)/3);
+    }
+}

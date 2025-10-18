@@ -1,0 +1,29 @@
+@use '../util' as u;
+
+.main-text{
+    text-align: center;
+    margin: 3rem 1rem 5rem;
+    h1{
+        color: var(--purple-dark);
+        font-size: 3rem;
+        font-weight: 500;
+        @include u.big{
+            font-size: 2.5rem;
+        }
+    }
+    p{
+        color: var(--gray-medium);
+        font-size: 1.25rem;
+        line-height: 2rem;
+        margin: 0 1rem;
+        @include u.big{
+            margin: 1rem 0;
+            font-size: 1rem;
+        }
+    }
+    @include u.big{
+        text-align: left;
+        width: 30rem;
+        margin-left: 5%;
+    }
+}

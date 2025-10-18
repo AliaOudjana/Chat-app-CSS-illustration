@@ -1,0 +1,33 @@
+@use '../util' as u;
+
+.app-header{
+    width: 100%;
+    border-radius: 1.5rem 1.5rem 0.5rem 0.5rem;
+    padding: 2rem 1rem 1rem 1rem;
+    @include u.pink-purple-gradient;
+    color: var(--white);
+    box-shadow: 0 -0.1rem 0.5rem 0 var(--gray-light);
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 0.5rem;
+    align-items: center;
+    img{
+        height: 2rem;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        border: 2px solid var(--white);
+    }
+    h2{
+        margin: 0;
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+    p{
+        color: var(--purple-light);
+        margin: 0;
+        font-size: 0.7rem;
+    }
+    .more-vert{
+        margin-left: auto;
+    }
+}

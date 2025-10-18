@@ -1,0 +1,22 @@
+:root{
+    // Primary
+
+    // Text
+    --purple-extra-light: hsl(271.76, 45.95%, 92.75%); //right chat bg
+    --purple-light: hsl(276, 100%, 81%); //sub-heading at the top of the app UI
+    --purple-medium: hsl(276, 55%, 52%); //chat on the left
+    --purple-dark: hsl(271, 36%, 24%); //main heading
+    --gray-medium: hsl(270, 7%, 64%); //chat on the right, paragraph
+    --gray-light: hsl(206, 6%, 79%); //placeholder text
+
+    // Gradients
+    --pink-gradient: hsl(293, 100%, 63%);
+    --purple-gradient: hsl(264, 100%, 61%);
+
+    // Secondary
+
+    --white: hsl(0, 100%, 100%);
+    --bg: hsl(270, 20%, 96%);
+    --submit-btn-bg: hsl(271, 36%, 24%);
+    --radio-btn-outline: hsl(289, 100%, 72%);
+}

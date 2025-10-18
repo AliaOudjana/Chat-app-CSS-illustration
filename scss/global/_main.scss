@@ -1,0 +1,48 @@
+@use '../util' as u;
+
+@font-face {
+    font-family: 'Rubik';
+    src: url('../assets/fonts/Rubik/Rubik-VariableFont_wght.ttf');
+}
+
+:root{
+    --bg-shape-width: 30rem;
+}
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    font-family: 'Rubik', sans-serif;
+}
+
+body{
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--bg);
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.main-content{
+    margin-top: 5rem;
+}
+
+@include u.big{
+    .main-content{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-around;
+        align-items: center;
+    }
+}
+
+.attribution{
+    color: var(--purple-medium);
+    text-align: center;
+    padding: 2rem 1rem;
+    a{
+        color: var(--purple-dark);
+    }
+}

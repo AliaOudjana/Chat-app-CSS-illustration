@@ -1,0 +1,89 @@
+@use '../util/' as u;
+
+.chat-left{
+    background: var(--purple-extra-light);
+    color: var(--purple-medium);
+    margin-left: 0.5rem;
+    border-radius: 0.7rem 0.7rem 0.7rem 0.2rem;
+}
+.chat-right{
+    background: var(--white);
+    color: var(--gray-medium);
+    margin: 0 0.5rem 0 auto;
+    border-radius: 0.7rem 0.7rem 0.2rem 0.7rem;
+    box-shadow: 0 0.5rem 1rem 0.2rem var(--gray-light);
+}
+.chat-bubble{
+    max-width: 60%;
+    font-size: 0.7rem;
+    padding: 0.4rem 0.8rem;
+    align-content: center;
+    p{
+        margin: 0;
+    }
+}
+label{
+    max-width: 70%;
+    @include u.pink-purple-gradient;
+    color: var(--purple-light);
+    border-radius: 0.7rem 0.7rem 0.7rem 0.2rem;
+    margin-left: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    &::before{
+        content: "";
+        height: 1rem;
+        width: 1rem;
+        border-radius: 50%;
+        border: 1.5px solid var(--radio-btn-outline)
+    }
+    input[type="radio"]{
+        position: absolute;
+        opacity: 0;
+    }
+    span{
+        margin-left: auto;
+        color: var(--white);
+        font-size: 0.9rem;
+        font-weight: 700;
+    }
+}
+
+.chat{
+    opacity: 0;
+    scale: 0.8;
+    animation: appear 0.7s ease-out forwards;
+
+    &:nth-child(2){
+        animation-delay: 0.7s;
+    }
+    &:nth-child(3){
+        animation-delay: 1.4s;
+    }
+    &:nth-child(4){
+        animation-delay: 2.1s;
+    }
+    &:nth-child(5){
+        animation-delay: 2.8s;
+    }
+    &:nth-child(6){
+        animation-delay: 3.5s;
+    }
+    &:nth-child(7){
+        animation-delay: 4.2s;
+    }
+    &:nth-child(8){
+        animation-delay: 4.9s;
+    }
+    &:nth-child(9){
+        animation-delay: 5.6s;
+    }
+}
+
+@keyframes appear{
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}

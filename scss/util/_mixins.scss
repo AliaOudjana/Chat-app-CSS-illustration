@@ -1,0 +1,21 @@
+@mixin pink-purple-gradient{
+    background: linear-gradient(to bottom left, var(--pink-gradient), var(--purple-gradient));
+}
+
+@mixin bg-shape{
+    width: var(--bg-shape-width);
+    height: 38rem;
+    border-radius: 0 0 calc(var(--bg-shape-width)/2) calc(var(--bg-shape-width)/2);
+    z-index: -999;
+    isolation: isolate;
+    position: fixed;
+    @include big{
+        height: 48rem;
+    }
+}
+
+@mixin big{
+    @media (768px < width){
+        @content;
+    }
+}
